@@ -1,12 +1,13 @@
 {
-  "version": "1.0.33",
+  "version": "1.0.34",
   "minimum_version": "1.0.0",
-  "download_url": "https://github.com/dineshsahu44/IDoraUpdate/releases/download/v1.0.33/IDora.Studio-1.0.33-Setup.exe",
-  "sha256": "30a68488bdd03614887ac0b66169855be1137d76e4395274c49cde8d395bb8b7",
+  "download_url": "https://github.com/dineshsahu44/IDoraUpdate/releases/download/v1.0.34/IDora.Studio-1.0.34-Setup.exe",
+  "sha256": "b136d39f876613e6dde03c6e77e02bf5d8bc6100f1dcd0725da424dd43ac18d5",
   "mandatory": true,
   "notes": [
-    "Full user control over layer Z-Index with real-time stacking order and persistence",
-    "Instant canvas restacking on layer creation (Text, Photo, Icon, QR/Barcode)",
-    "Enhanced card view side switching with clean workspace and dimension state reset"
+    "Fixed blank white screen startup stalls with dark background initialization and automatic crash/GPU recovery logging",
+    "Redesigned Open Project dialog with a multi-column project card grid showing Created and Modified dates",
+    "Added live project search, sorting options (Name A-Z, Z-A, Modified, Created), and double-click to open",
+    "Added animated loading indicator with non-blocking async batch loading for large project lists"
   ]
 }
