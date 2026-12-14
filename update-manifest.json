@@ -1,13 +1,11 @@
 {
-  "version": "1.0.34",
+  "version": "1.0.35",
   "minimum_version": "1.0.0",
-  "download_url": "https://github.com/dineshsahu44/IDoraUpdate/releases/download/v1.0.34/IDora.Studio-1.0.34-Setup.exe",
-  "sha256": "b136d39f876613e6dde03c6e77e02bf5d8bc6100f1dcd0725da424dd43ac18d5",
+  "download_url": "https://github.com/dineshsahu44/IDoraUpdate/releases/download/v1.0.35/IDora.Studio-1.0.35-Setup.exe",
+  "sha256": "bda5f0b670a11d8560d94413f08d5dd45e5f7df4bdfcdb2626ede8337e0f23d6",
   "mandatory": true,
   "notes": [
-    "Fixed blank white screen startup stalls with dark background initialization and automatic crash/GPU recovery logging",
-    "Redesigned Open Project dialog with a multi-column project card grid showing Created and Modified dates",
-    "Added live project search, sorting options (Name A-Z, Z-A, Modified, Created), and double-click to open",
-    "Added animated loading indicator with non-blocking async batch loading for large project lists"
+    "Added offline 'Fix Hair Color' option (AI Enhance tab and bulk Image Processing tool) to darken gray/washed-out hair from blurry camera photos to natural black",
+    "Added custom file-name and folder naming patterns (from Excel columns) for 'Save card in separate folder' print export, with an option to skip full page-grid generation"
   ]
 }
