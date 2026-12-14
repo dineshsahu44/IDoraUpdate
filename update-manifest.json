@@ -1,11 +1,11 @@
 {
-  "version": "1.0.35",
+  "version": "1.0.36",
   "minimum_version": "1.0.0",
-  "download_url": "https://github.com/dineshsahu44/IDoraUpdate/releases/download/v1.0.35/IDora.Studio-1.0.35-Setup.exe",
-  "sha256": "bda5f0b670a11d8560d94413f08d5dd45e5f7df4bdfcdb2626ede8337e0f23d6",
+  "download_url": "https://github.com/dineshsahu44/IDoraUpdate/releases/download/v1.0.36/IDora.Studio-1.0.36-Setup.exe",
+  "sha256": "6019789f6a46a059050c6e20d42d1377d3df82f25de316de46c779180d31f008",
   "mandatory": true,
   "notes": [
-    "Added offline 'Fix Hair Color' option (AI Enhance tab and bulk Image Processing tool) to darken gray/washed-out hair from blurry camera photos to natural black",
-    "Added custom file-name and folder naming patterns (from Excel columns) for 'Save card in separate folder' print export, with an option to skip full page-grid generation"
+    "Fixed auto-updater getting stuck on slow/unstable connections — downloads now time out and automatically retry instead of hanging indefinitely",
+    "Added optional 'Max File Size (KB)' limit for individual card image export (Save card in separate folder) — automatically reduces JPEG quality to fit the target size without shrinking pixel dimensions"
   ]
 }
